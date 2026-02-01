@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hieght{
+    min-height: 200px;
+}
+.Button{
+    border: none; 
+    border-radius: 0%;
+}
+.disable{
+    color: #666;    
+}
+.bottom-border{
+    border-bottom: 5px solid black;
+}
